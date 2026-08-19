@@ -1,0 +1,24 @@
+$kind: http-request
+description: |-
+  Authenticates a user, rate-limits by email + IP, and issues an
+  access/refresh token pair. See module-level docstring history for
+  the original design brief.
+url: "{{baseUrl}}/api/auth/login/"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "GPKU@UzCkxcswmDMfIwyIZIg.yu",
+      "password": "string"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{bearerToken}}"
+settings: {}
+examples: ./.resources/auth login create.resources/examples
+order: 1000

@@ -1,0 +1,9 @@
+$kind: collection
+name: refresh
+scripts:
+  - type: http:afterResponse
+    code: "if (pm.response.code === 200) { pm.environment.set('access_token', pm.response.json().access);\r
+
+      \    pm.environment.set('refresh_token', pm.response.json().refresh); }"
+    language: text/javascript
+order: 4000

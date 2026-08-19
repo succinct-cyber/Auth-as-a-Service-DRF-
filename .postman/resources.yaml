@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 7af3565f-6408-4043-8ef1-e183923affbe
+
+localResources:
+  documents:
+    - ../README.md
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/Auth-as-a-Service API: b5c7b6ff-230f-4282-9525-f0cbc0fe1bcf

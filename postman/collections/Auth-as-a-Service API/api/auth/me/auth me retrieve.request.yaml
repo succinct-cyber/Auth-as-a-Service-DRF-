@@ -1,0 +1,12 @@
+$kind: http-request
+name: auth me retrieve
+description: Given to you — proves the access token + IsAuthenticated default works.
+url: "{{baseUrl}}/api/auth/me/"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+settings: {}
+examples: ./.resources/auth me retrieve.resources/examples
+order: 1000

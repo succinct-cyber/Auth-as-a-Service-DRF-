@@ -1,0 +1,5 @@
+$kind: collection
+name: Auth-as-a-Service API
+description: Standalone auth microservice — JWT with rotation + reuse detection.
+variables:
+  baseUrl: http://localhost:8000

@@ -1,0 +1,24 @@
+$kind: http-example
+name: Logged out (idempotent).
+request:
+  url: "{{baseUrl}}/api/auth/logout/"
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Authorization
+      value: Bearer <token>
+      description: "Added as a part of security scheme: bearer"
+  body:
+    type: json
+    content: |-
+      {
+        "refresh_token": "string"
+      }
+response:
+  statusCode: 204
+  statusText: No Content
+  body:
+    type: text
+    content: ""
+order: 1000

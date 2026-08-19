@@ -1,0 +1,24 @@
+$kind: http-request
+name: auth refresh create
+description: |-
+  Rotates a refresh token on every use, and detects reuse of a
+  token that's already been rotated away (the signature of a
+  stolen/replayed token).
+url: "{{baseUrl}}/api/auth/refresh/"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "refresh_token": "{{refresh_token}}"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{bearerToken}}"
+settings: {}
+examples: ./.resources/auth refresh create.resources/examples
+order: 1000

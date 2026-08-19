@@ -1,0 +1,7 @@
+$kind: collection
+name: logout
+auth:
+  type: bearer
+  credentials:
+    token: "{{access_token}}"
+order: 2000
